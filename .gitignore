@@ -1,0 +1,3 @@
+# Course materials can be large or copyrighted; keep them local.
+courses/*/materials/
+__pycache__/
