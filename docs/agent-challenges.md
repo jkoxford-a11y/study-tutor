@@ -11,7 +11,7 @@ Run a review session in Codex, then one in Claude Code on the same course. Compa
 **Idea:** the model doesn't remember anything. The files do. Memory is external, so you can swap agents.
 
 ## 3. Add a mode
-Invent one (e.g., "mechanism drill": arrow-pushing only, or "MCAT-style passage"). Add it to `workflows/modes.md`.
+Invent one (e.g., "flashcard blitz", "essay outline critique", or "MCAT/GRE-style passage"). Add it to `workflows/modes.md`.
 **Idea:** prompt design. Vague modes get vague behavior. Check what you actually got.
 
 ## 4. Make the briefing automatic

@@ -7,5 +7,5 @@
    - Misses by type, and what fixed each one
    - What to start with next time
    Keep it under 20 lines.
-3. Update `learner.md` only with patterns that will change how you teach. Examples: "analogies to enzyme cartoons don't help; he wants the thermodynamics", "rushes calc questions, check units". Replace stale notes; don't let the file grow forever.
-4. Tell him in three lines: what went well, the one thing to fix, and when the next review is due. If something in the rules got in the way today, suggest he change it.
+3. Update `learner.md` only with patterns that will change how you teach. Examples: "concrete examples land better than definitions", "rushes calc questions, check units". Replace stale notes; don't let the file grow forever.
+4. Tell them in three lines: what went well, the one thing to fix, and when the next review is due. If something in the rules got in the way today, suggest they change it.

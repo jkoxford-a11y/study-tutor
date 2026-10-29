@@ -4,12 +4,16 @@ A study partner that runs inside a coding agent (Codex or Claude Code). It quizz
 
 There's no app here. It's plain text files and one small Python script. The agent reads the rules, runs the script, and keeps notes. Everything is yours to read, change, or break.
 
-## Setup (Windows)
+Works for any course: you bring the materials, it builds the concept map.
 
-1. Install [Python](https://www.python.org/downloads/) if you don't have it. Check by running `python --version` or `py --version`.
-2. Get this folder onto your machine: clone it with git, or just download it.
-3. Open the folder in Codex (CLI, app, or VS Code extension) or Claude Code.
-4. Say `start`. The first time, it'll ask a few questions to set your preferences.
+## Setup
+
+1. Install [Python](https://www.python.org/downloads/) if you don't have it. Check with `python --version` (Windows: `py --version`; Mac: `python3 --version`).
+2. Get the folder:
+   - With git: `git clone https://github.com/jkoxford-a11y/study-tutor.git`
+   - Without git: green **Code** button on GitHub → **Download ZIP**, then unzip.
+3. Open the folder in an AI coding agent: Codex (CLI, app, or VS Code extension), Claude Code, or another agent that reads `AGENTS.md`.
+4. Say `start`. The first time, it asks a few questions about you and how you want to be tutored.
 
 Codex reads `AGENTS.md`. Claude Code reads `CLAUDE.md`, which just points to `AGENTS.md`. Same rules, either agent. In Claude Code you can also type `/start`, `/wrap`, `/add-course`.
 
@@ -33,6 +37,8 @@ Codex reads `AGENTS.md`. Claude Code reads `CLAUDE.md`, which just points to `AG
 | `courses/<id>/` | Concept map, mastery data, miss log, session notes | Tutor, through the script |
 
 Course materials are gitignored (big files, copyrighted slides). Everything else is worth committing so you have a history.
+
+**Your copy is yours.** Your preferences, notes, and miss logs live in this folder. If you put it on GitHub, make your repo **private**. Don't push your logs to a public fork.
 
 ## Make it yours
 

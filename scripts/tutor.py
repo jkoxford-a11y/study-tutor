@@ -3,13 +3,13 @@
 The agent calls this instead of hand-editing JSON, so the log format stays
 consistent over a whole semester. Standard library only.
 
-  python scripts/tutor.py new-course biochem2
-  python scripts/tutor.py concept biochem2 mm-kinetics "Michaelis-Menten kinetics" --prereq enzyme-basics
-  python scripts/tutor.py hit  biochem2 mm-kinetics --conf 4 --hint 0
-  python scripts/tutor.py miss biochem2 mm-kinetics --type misconception --conf 5 \
-      --q "What does a low Km mean?" --answer "low affinity" --fix "Low Km = high apparent affinity"
+  python scripts/tutor.py new-course calc2
+  python scripts/tutor.py concept calc2 chain-rule "Chain rule" --prereq composition
+  python scripts/tutor.py hit  calc2 chain-rule --conf 4 --hint 0
+  python scripts/tutor.py miss calc2 chain-rule --type misconception --conf 5 \
+      --q "d/dx sin(x^2)?" --answer "cos(x^2)" --fix "Multiply by the inner derivative: 2x cos(x^2)"
   python scripts/tutor.py brief [course]
-  python scripts/tutor.py list biochem2
+  python scripts/tutor.py list calc2
 """
 
 import argparse
@@ -172,12 +172,12 @@ def main():
     for name, fn in (("hit", cmd_hit), ("miss", cmd_miss)):
         s = sub.add_parser(name)
         s.add_argument("course"); s.add_argument("concept")
-        s.add_argument("--conf", type=int, help="his confidence 1-5 before answering")
+        s.add_argument("--conf", type=int, help="confidence 1-5 before answering")
         s.add_argument("--hint", type=int, default=0, help="hint level used 0-3")
         if name == "miss":
             s.add_argument("--type", required=True, help="error type, see AGENTS.md")
             s.add_argument("--q", required=True, help="the question")
-            s.add_argument("--answer", required=True, help="what he said")
+            s.add_argument("--answer", required=True, help="what the student said")
             s.add_argument("--fix", required=True, help="the correct idea, one line")
         s.set_defaults(f=fn)
 
